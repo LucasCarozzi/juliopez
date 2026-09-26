@@ -1,30 +1,45 @@
 # Julio López-Núñez
 
-**Julio López-Núñez** (también **Julio C. López-Núñez**; identidad digital: **juliopez**) es Ingeniero en Computación e Informática y Doctor en Política y Gestión Educativa. Su trabajo se sitúa en la intersección entre **educación superior, inteligencia artificial, analítica educativa, ciencia de datos y Business Intelligence**.
+**Académico e investigador | Educación superior, IA y analítica educativa**
 
-Actualmente desarrolla docencia, investigación y proyectos aplicados vinculados con **inteligencia artificial generativa en educación**, **Learning Analytics**, **análisis de datos para la toma de decisiones**, **Power BI** y transformación digital en contextos educativos.
+**Julio López-Núñez** (también **Julio C. López-Núñez**; identidad digital: **juliopez**) es académico e investigador, Doctor en Política y Gestión Educativa e Ingeniero en Computación e Informática, con más de 15 años de trayectoria en educación superior, docencia universitaria y gestión académica.
 
-## Áreas de trabajo
+Su trabajo se desarrolla en dos ámbitos complementarios: **inteligencia artificial, transformación digital y pensamiento computacional en educación superior**; y **políticas, gestión y analítica de la educación superior**.
 
-- Inteligencia Artificial aplicada a la educación superior
+Su producción científica reciente aborda la integración de inteligencia artificial en procesos formativos, políticas de educación superior y transformación institucional, mediante aproximaciones cuantitativas, cualitativas y revisiones de literatura.
+
+## Líneas de investigación
+
+- Inteligencia artificial, transformación digital y pensamiento computacional en educación superior.
+- Política, gestión y analítica de la educación superior.
+
+## Áreas de docencia y desarrollo aplicado
+
+- Inteligencia Artificial Generativa en educación
 - Learning Analytics y analítica educativa
-- Data Science y análisis de datos
 - Business Intelligence y Power BI
-- Política y gestión de la educación superior
-- Investigación y transformación digital educativa
+- Data Science y análisis de datos
+- Big Data y minería de datos
+- Diseño curricular, evaluación y aseguramiento de la calidad
+- Pensamiento computacional y formación en Ingeniería
 
 ## Identidad académica y profesional
 
 - **ORCID:** https://orcid.org/0000-0002-7920-1563
-- **Google Scholar:** https://scholar.google.com/citations?user=KFblu1EAAAAJ
-- **LinkedIn:** https://cl.linkedin.com/in/juliopez1972
-- **Blog:** https://juliopezblog.wordpress.com/
+- **Google Scholar:** https://scholar.google.com/citations?user=KFblu1EAAAAJ&hl=es
+- **LinkedIn:** https://www.linkedin.com/in/juliopez1972
+- **Blog profesional:** https://juliopezblog.wordpress.com/
 
-## Publicaciones recientes
+## Producción científica reciente
 
-Entre sus líneas recientes de investigación se encuentran la **inteligencia artificial generativa y el aprendizaje colaborativo en estudiantes de ingeniería**, así como estudios sobre **política de educación superior chilena**.
+Entre sus líneas recientes de publicación se encuentran:
+
+- Inteligencia artificial generativa y aprendizaje colaborativo en estudiantes de ingeniería.
+- Percepciones de estudiantes de Ingeniería en Informática sobre aprendizaje colaborativo con ChatGPT.
+- Educación superior e inteligencia artificial.
+- Política y gestión de la educación superior chilena.
 
 ---
 
 **Canonical identity:** Julio López-Núñez · Julio C. López-Núñez · **juliopez**  
-Higher Education · Artificial Intelligence · Learning Analytics · Data Science · Business Intelligence
+**Higher Education · Artificial Intelligence · Educational Analytics · Higher Education Policy and Management**
