@@ -38,3 +38,27 @@ Citybikes → Python → Kafka → Spark → JSON → Google Sheets → Looker S
 ## Dashboard
 
 [Visualizar dashboard en Looker Studio](https://datastudio.google.com/reporting/b914a6c5-a8db-488f-b80c-1baa85473700)
+
+## Instrucciones de ejecución
+
+Con Kafka y Spark previamente iniciados:
+
+1. Ejecutar el productor Python:
+
+   ```bash
+   python productor_citybikes.py
+   ```
+
+2. Ejecutar Spark Structured Streaming:
+
+   ```bash
+   /spark/bin/spark-submit --master local[1] --packages org.apache.spark:spark-sql-kafka-0-10_2.11:2.4.0 /tmp/procesamiento_spark.py
+   ```
+
+3. Ejecutar el cálculo de indicadores:
+
+   ```bash
+   /spark/bin/spark-submit --master local[1] /tmp/indicadores_bicing.py
+   ```
+
+Los scripts Spark deben copiarse previamente al contenedor spark-master, en la carpeta /tmp.
